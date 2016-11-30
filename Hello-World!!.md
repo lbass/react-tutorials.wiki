@@ -29,5 +29,5 @@
 }
 </code>
 </pre>
-<br></br><br></br>
+<br></br>
 [예제코드링크](https://github.com/lbass/react-tutorials/tree/master/page/ch_01)
