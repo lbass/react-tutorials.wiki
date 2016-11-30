@@ -41,4 +41,5 @@ _textChange는 setState()를 통해 state를 변경하는 작업을 합니다.<b
 * 값이 바뀌지 않아도 setState()가 호출되면 리액트는 UI를 업데이트합니다.<br></br>
 * state 객체의 직접 접근은 사용하지 않습니다. setState()를 통해 접근하여야 내부적인 메커니즘이 사용되므로 this.state에 직접 업데이트 하는 것은 예기치 못한 상황을 불러오게 됩니다. (this.props의 경우와 비슷합니다.)<br></br>
 <br></br>
-[예제코드링크](https://github.com/lbass/react-tutorials/blob/master/page/ch_02/2.state.html)
+
+[https://github.com/lbass/react-tutorials/blob/master/page/ch_02/2.state.html 예제코드링크]
