@@ -1,5 +1,4 @@
-<br></br>
-# Hello World
+
 <br></br>
  * ReactDOM은 화면에 렌더링을 위한 객체입니다. UI를 그려주는 객체입니다.<br></br>
 <br></br>
