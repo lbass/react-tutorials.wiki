@@ -1,6 +1,6 @@
 
 <br></br>
- * ReactDOM은 화면에 렌더링을 위한 객체입니다. UI를 그려주는 객체입니다.<br></br>
+ * ReactDOM은 화면에 렌더링 즉 UI를 그려주는 객체입니다.<br></br>
 <br></br>
  * 이름이 비슷한 React.DOM 이라는 객체도 존재하는데 이 객체는 DOM요소를 제공합니다. (ex: span, div ...)<br></br>
 <br></br>
