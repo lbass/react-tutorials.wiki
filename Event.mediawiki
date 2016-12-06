@@ -45,7 +45,7 @@ document.getElementById('parent').addEventListener('click', function(event) {
 그 결과 브라우저 불일치문제를 해결하고 구문도 UI와 이벤트 리스너를 함께 유지하기 쉽도록 만들어줍니다.<br>
 리액트의 이벤트에 대해 알아보도록 하겠습니다.<br><br>
 
-### SyntheticEvent - 합성이벤트
+===SyntheticEvent - 합성이벤트===
 DOM의 이벤트를 랩핑한 객체입니다. 인터페이스는 다음과 같습니다.
 
 `boolean bubbles`
