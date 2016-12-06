@@ -3,10 +3,9 @@
 
 기존의 이벤트 처리 방식
 
-<pre>
-
+<pre><code>
 <button onclick="doStuff">
-
+</code>
 </pre>
 
 위의 방식은 인라인 이벤트 핸들러를 사용하는 방식입니다. 코드가 단순하여 읽기가 쉽습니다.
