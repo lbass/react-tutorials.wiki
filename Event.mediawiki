@@ -1,8 +1,7 @@
 리액트에서는 성능과 편의성, 유효성 유지를 위해 자체 합성 이벤트 시스템을 이용합니다.
 이러한 방식을 채택한 이유를 알기 위해 기존 이벤트 처리 방식을 살펴보도록 하겠습니다. 
 
-기존의 이벤트 처리 방식
-
+===기존의 이벤트 처리 방식===
 
 <pre><button onclick="doStuff"></pre>
 
@@ -11,8 +10,10 @@
 제공받은 코드 안에 있을 경우 추적이 어렵게 됩니다.
 이러한 문제점을 해결하기 위해 addEventListener를 활용한 이벤트 위임방법을 사용합니다.
 이제 이벤트 위임을 이용하는 방법을 보겠습니다.
-<pre>
 
+===이벤트위임방식===
+
+<pre>
 <div id="parent">
   <button id="ok">OK</button>
   <button id="cancel">Cancel</button>
@@ -33,7 +34,6 @@ document.getElementById('parent').addEventListener('click', function(event) {
   }
 });
 </script>
-
 </pre>
 
 하지만 이 이벤트 위임방식도 다음과 같은 문제가 있습니다.
