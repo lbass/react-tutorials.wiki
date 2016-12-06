@@ -87,5 +87,8 @@ String type
       document.getElementById("app")
     );
 </pre>
-Counter는 클릭이벤트를 render() 에서 바인딩을 하고 있습니다. {onClick: this.onClick}
+Counter는 클릭이벤트를 render() 에서 바인딩을 하고 있습니다. 
+<pre>
+{onClick: this.onClick}
+</pre>
 컴포넌트 단위로 UI와 이벤트핸들러가 정의되어 있어 코드의 확인이 편리합니다.
