@@ -43,3 +43,26 @@ Props란 컴포넌트 내부의 immutable data로 읽기 전용이라 생각하�
 검증은 필수여부, 데이터형식 등 다양하게 지원을 하지만 런타임 시에 특별한 조치는 없고 console을 통해 오류메세지를 표시하여 주는 정도로 기능을 지원합니다.<br><br>
 
 [https://github.com/lbass/react-tutorials/blob/master/page/ch_02/props/02.propTypes.html 예제코드링크]<br>
+
+컴포넌트가 선택적으로 프로퍼티를 받는 경우 프로퍼티를 제공하지 않아도 컴포넌트가 작동할 수 있는 조치가 필요합니다.<br>
+getDefaultProps() 메소드를 컴포넌트에서 구현하면 이러한 기본 프로터피 값을 세팅할 수 있게됩니다.<br>
+<pre>
+    var Component = React.createClass({
+      propTypes : {
+        name: React.PropTypes.string.isRequired,
+      },
+      getDefaultProps: function() {
+        return {
+          name: 'Lbass'
+        }
+      },
+      render: function() {
+        return React.DOM.span(null, "My name is " + this.props.name);
+      }
+    });
+</pre>
+<br>
+getDefaultProps를 통해 전달받은 프로퍼티가 없다하여도 필수가 되는 기본값을 세팅하여 컴포넌트의 오동작을 방지할 수 있습니다.<br>
+<br>
+
+[https://github.com/lbass/react-tutorials/blob/master/page/ch_02/props/03.defaultProps.html 예제코드링크]<br>
