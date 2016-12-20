@@ -1,0 +1,28 @@
+
+<br>
+Props란 컴포넌트 내부의 immutable data로 읽기 전용이라 생각하면 됩니다.<br>
+컴포넌트를 사용할때 넘겨주는 인자값으로 이 Props에 따라 다르게 렌더링 또는 작동하게 됩니다.<br>
+이 Props는 컴포넌트 내부적으로 this.props를 통해 접근할 수 있습니다.<br>
+예를 들어 name 속성에 접근하기 위해서는 this.props.name을 사용하여 접근할 수 있습니다.<br>
+다만 값을 변경 하기 위해서는 this.props.name을 사용하는 것이 아니라 this.name을 사용해야 합니다.<br>
+실제로 ECMA-Script5에서는 this.props를 변경 할 수 없도록 강제하고 있습니다.<br>
+<br>
+아래 예제를 참고합니다.
+<pre>
+    var Component = React.createClass({
+      render: function() {
+        return React.DOM.span(null, "My name is " + this.props.name);
+      }
+    });
+
+    ReactDOM.render(
+      React.createElement(Component, {
+        name: "Bob"
+      }),
+      document.getElementById("app")
+    );
+</pre>
+<br>
+컴포넌트를 사용할때 {name : "Bob"} 과 같이 props를 세팅하여 전달이 가능합니다.
+
+[https://github.com/lbass/react-tutorials/blob/master/page/ch_02/props/01.porps.html 예제코드링크]
