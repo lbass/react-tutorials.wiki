@@ -1,5 +1,35 @@
 
 <br></br>
+리액트를 사용하기 위해서는 먼저 리액트 라이브러리가 필요합니다.<br>
+더이상 http://reactjs.com에서 다운로드 링크를 제공하지 않기 때문에 https://facebook.github.io/react/docs/installation.html를 참고하여 설치를 진행합니다.<br>
+npm을 사용하여 설치하므로 Nodejs를 설치하여야 합니다.<br></br>
+
+예제는 매우 간단하게 작성할 예정으로 꼭 필요한 라이브러리만을 직접 지정하여 사용합니다.<br>
+
+간단한 예제를 살펴보겠습니다.
+
+<pre>
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello React 01</title>
+    <meta charset="utf-8">
+  </head>
+  <body>
+    <div id="app">
+      <!-- 앱이 렌더링 되는 위치-->
+    </div>
+    <!-- 페이지 렌더링을 우선하기 위해 스크립트 참조를 하단에 위치한다.-->
+    <script src="../node_modules/react/dist/react.js"></script>
+    <script src="../node_modules/react-dom/dist/react-dom.js"></script>
+    <script>
+     //앱 코드
+    </script>
+  </body>
+</html>
+</pre>
+
+
  * ReactDOM은 화면에 렌더링 즉 UI를 그려주는 객체입니다.<br></br>
 <br></br>
  * 이름이 비슷한 React.DOM 이라는 객체도 존재하는데 이 객체는 DOM요소를 제공합니다. (ex: span, div ...)<br></br>
