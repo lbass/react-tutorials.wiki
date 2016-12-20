@@ -20,8 +20,8 @@ npm을 사용하여 설치하므로 Nodejs를 설치하여야 합니다.<br></br
       <!-- 앱이 렌더링 되는 위치-->
     </div>
     <!-- 페이지 렌더링을 우선하기 위해 스크립트 참조를 하단에 위치한다.-->
-    <script src="../node_modules/react/dist/react.js"></script>
-    <script src="../node_modules/react-dom/dist/react-dom.js"></script>
+    '<script src="../node_modules/react/dist/react.js"></script>
+    '<script src="../node_modules/react-dom/dist/react-dom.js"></script>
     <script>
      //앱 코드
     </script>
