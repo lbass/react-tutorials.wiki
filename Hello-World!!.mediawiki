@@ -25,12 +25,10 @@ React.DOM을 사용하여 DOM 속성을 컨트롤할때 class와 for는 예약�
 </pre>
 <br>
 위와 같이 각각 ClassName과 htmlFor를 사용하도록 하고 있습니다.<br>
-또 style은 자바스크립트 객체를 사용하여야 합니다. 아래 예를 확인 합니다.<br>
-  - font-family(X) -> fontFamily(O)<br>
-<br><
- * CSS 프로퍼티를 사용할 때에는 자바스크립트 API이름을 사용하여야 한다는 사실을 인지합니다.<br></br>
-<br></br>
-예)
+또 style을 사용할 때에는 아래와 같이 자바스크립트 객체를 사용하여야 합니다.<br>
+  - font-family(X) -> fontFamily(O)
+
+예를 보겠습니다.<ㅠbrMBr
 <pre>
 <code>
 {
