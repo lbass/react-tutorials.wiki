@@ -40,6 +40,6 @@ Props란 컴포넌트 내부의 immutable data로 읽기 전용이라 생각하�
 </pre>
 <br>
 위와 같이 선언하면 props의 name 값에 대한 검증을 실시 할 수 있게 됩니다.<br>
-검증은 필수여부, 데이터형식 등 다양하게 지원을 하지만 런타임 시에 특별한 조치는 없고 console을 통해 오류메세지를 표시하여 주는 정도로 기능을 지원합니다.
+검증은 필수여부, 데이터형식 등 다양하게 지원을 하지만 런타임 시에 특별한 조치는 없고 console을 통해 오류메세지를 표시하여 주는 정도로 기능을 지원합니다.<br>
 
 [https://github.com/lbass/react-tutorials/blob/master/page/ch_02/props/02.propTypes.html 예제코드링크]<br>
