@@ -2,12 +2,9 @@
 <br></br>
 리액트를 사용하기 위해서는 먼저 리액트 라이브러리가 필요합니다.<br>
 더이상 http://reactjs.com에서 다운로드 링크를 제공하지 않기 때문에 https://facebook.github.io/react/docs/installation.html를 참고하여 설치를 진행합니다.<br>
-npm을 사용하여 설치하므로 Nodejs를 설치하여야 합니다.<br></br>
-
-예제는 매우 간단하게 작성할 예정으로 꼭 필요한 라이브러리만을 직접 지정하여 사용합니다.<br><br>
-
-링크를 통해 해당 예제 소스를 확인합니다.<br><br>
-
+npm을 사용하여 설치하므로 Nodejs를 설치하여야 합니다.<br>
+예제는 매우 간단하게 작성할 예정으로 꼭 필요한 라이브러리만을 직접 지정하여 사용합니다.<br>
+링크를 통해 해당 예제 소스를 확인합니다.<br>
 [https://github.com/lbass/react-tutorials/blob/master/page/ch_01/1.01.hello.html 예제코드링크]
 
  * ReactDOM은 화면에 렌더링 즉 UI를 그려주는 객체입니다.<br></br>
