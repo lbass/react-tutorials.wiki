@@ -23,14 +23,13 @@ React.DOM을 사용하여 DOM 속성을 컨트롤할때 class와 for는 예약�
       },
       "Hello World!")
 </pre>
-<br>
+<br><br>
 위와 같이 각각 ClassName과 htmlFor를 사용하도록 하고 있습니다.<br>
 또 style을 사용할 때에는 아래와 같이 자바스크립트 객체를 사용하여야 합니다.<br>
   - font-family(X) -> fontFamily(O)
 
-예를 보겠습니다.<ㅠbrMBr
+예를 보겠습니다.<br>
 <pre>
-<code>
 {
   className: "pretty",  //className 사용
   htmlFor: "me",
@@ -40,7 +39,6 @@ React.DOM을 사용하여 DOM 속성을 컨트롤할때 class와 for는 예약�
     fontFamily: "Verdana"
   }
 }
-</code>
 </pre>
 <br></br>
 [예제코드링크](https://github.com/lbass/react-tutorials/tree/master/page/ch_01)
